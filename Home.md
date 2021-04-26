@@ -21,5 +21,6 @@ Jupiter notebook (Python coding)
 ## Applications: 
 Slack, Google drive, Google Presentation, Google Document, Zoom
 
-## Our project will analyze the available data and will try to find a good machine learning method for predicting credit card application approval
+## Goal:
+Our project will analyze the available data and will try to find a good machine learning method for predicting credit card application approval
 
